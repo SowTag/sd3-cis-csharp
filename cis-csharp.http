@@ -1,6 +1,0 @@
-@cis_csharp_HostAddress = http://localhost:5064
-
-GET {{cis_csharp_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
