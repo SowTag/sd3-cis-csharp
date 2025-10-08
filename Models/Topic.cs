@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace cis_csharp.Model;
+namespace cis_csharp.Models;
 
 public class Topic
 {
@@ -8,9 +8,9 @@ public class Topic
 
     public Guid OwnerId { get; set; }
 
-    public string Title { get; set; }
+    public required string Title { get; set; }
 
-    public string Description { get; set; }
+    public required string Description { get; set; }
 
     public DateTimeOffset CreatedAt { get; set; }
 

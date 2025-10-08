@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace cis_csharp.Model;
+namespace cis_csharp.Models;
 
 public class Vote
 {
@@ -15,5 +15,5 @@ public class Vote
 
     public DateTimeOffset CreatedAt { get; set; }
 
-    [ForeignKey(nameof(IdeaId))] public Idea Idea { get; set; }
+    [ForeignKey(nameof(IdeaId))] public required Idea Idea { get; set; }
 }
