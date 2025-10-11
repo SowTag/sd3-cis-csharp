@@ -1,13 +1,16 @@
 using DotNetEnv;
 using cis_csharp.Data;
 using cis_csharp.Services;
+using cis_csharp.Authentication;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Authentication;
 
 Env.Load();
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddOpenApi();
 
+// Configuración de la base de datos
 var mysqlUser = Environment.GetEnvironmentVariable("DB_USER");
 var mysqlPass = Environment.GetEnvironmentVariable("DB_PASS");
 var mysqlHost = Environment.GetEnvironmentVariable("DB_HOST");
@@ -21,7 +24,17 @@ builder.Services.AddDbContext<MySqlDbContext>(options =>
     options.UseMySql(mysqlConnectionString, ServerVersion.AutoDetect(mysqlConnectionString))
 );
 
-builder.Services.AddHttpClient<ITokenValidationService, TokenValidationService>();
+builder.Services.AddAuthentication("ExternalApiAuth")
+    .AddScheme<AuthenticationSchemeOptions, ExternalApiAuthenticationHandler>("ExternalApiAuth", options => { });
+
+builder.Services.AddAuthorization();
+
+builder.Services.AddHttpClient<ExternalApiAuthenticationHandler>((provider, client) =>
+{
+    var configuration = provider.GetRequiredService<IConfiguration>();
+    client.BaseAddress = new Uri(configuration["AuthApi:BaseUrl"] ?? "https://localhost:7000/");
+});
+
 builder.Services.AddScoped<ITopicService, TopicService>();
 builder.Services.AddControllers();
 
@@ -36,8 +49,10 @@ using (var scope = app.Services.CreateScope())
 if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 
-app.UseAuthentication();
-app.UseAuthorization();
+// ✅ MIDDLEWARE EN ORDEN CORRECTO
+app.UseRouting();
+app.UseAuthentication(); // ← PRIMERO
+app.UseAuthorization();  // ← DESPUÉS
 app.MapControllers();
 
 app.Run();
