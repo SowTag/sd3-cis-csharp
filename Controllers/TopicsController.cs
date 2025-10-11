@@ -1,10 +1,12 @@
-using System.Security.Claims;
+namespace cis_csharp.Controllers;
+
 using cis_csharp.Dtos;
 using cis_csharp.Services;
-using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Mvc;
+using cis_csharp.Authentication;
 
-namespace cis_csharp.Controllers;
+using System.Security.Claims;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 
 [ApiController]
 [Route("/api/v1/topics")]
