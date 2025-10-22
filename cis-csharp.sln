@@ -1,5 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+# 
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cis-csharp", "cis-csharp.csproj", "{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}"
 EndProject
 Global
@@ -12,5 +13,9 @@ Global
 		{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C0CD5D0-7E61-4EE1-9D19-44641744E5AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C0CD5D0-7E61-4EE1-9D19-44641744E5AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C0CD5D0-7E61-4EE1-9D19-44641744E5AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C0CD5D0-7E61-4EE1-9D19-44641744E5AD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
