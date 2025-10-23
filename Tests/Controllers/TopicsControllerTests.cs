@@ -135,4 +135,116 @@ public class TopicsControllerTests
         createdResult.Value.Should().BeEquivalentTo(createdTopic);
         _mockTopicService.Verify(s => s.CreateTopic(createDto, userId), Times.Once);
     }
+
+    [Fact]
+    public async Task UpdateTopic_WithValidId_ShouldReturnUpdatedTopic()
+    {
+        // Arrange
+        SetupAuthenticatedUser(TEST_USER_ID);
+        var topicId = Guid.NewGuid();
+        var updateDto = new CreateTopicDto
+        {
+            Title = "Updated Title",
+            Description = "Updated Description"
+        };
+        var updatedTopic = new TopicDto
+        {
+            Id = topicId,
+            Title = updateDto.Title,
+            Description = updateDto.Description
+        };
+
+        _mockTopicService.Setup(s => s.UpdateTopic(topicId, updateDto, Guid.Parse(TEST_USER_ID)))
+            .ReturnsAsync(updatedTopic);
+
+        // Act
+        var result = await _controller.UpdateTopic(topicId, updateDto);
+
+        // Assert
+        var okResult = Assert.IsType<OkObjectResult>(result);
+        okResult.Value.Should().BeEquivalentTo(updatedTopic);
+        _mockTopicService.Verify(s => s.UpdateTopic(topicId, updateDto, Guid.Parse(TEST_USER_ID)), Times.Once);
+    }
+
+    [Fact]
+    public async Task UpdateTopic_WithInvalidId_ShouldReturnNotFound()
+    {
+        // Arrange
+        SetupAuthenticatedUser(TEST_USER_ID);
+        var topicId = Guid.NewGuid();
+        var updateDto = new CreateTopicDto
+        {
+            Title = "Invalid Update",
+            Description = "Invalid"
+        };
+
+        _mockTopicService.Setup(s => s.UpdateTopic(topicId, updateDto, Guid.Parse(TEST_USER_ID)))
+            .ReturnsAsync((TopicDto?)null);
+
+        // Act
+        var result = await _controller.UpdateTopic(topicId, updateDto);
+
+        // Assert
+        Assert.IsType<NotFoundResult>(result);
+        _mockTopicService.Verify(s => s.UpdateTopic(topicId, updateDto, Guid.Parse(TEST_USER_ID)), Times.Once);
+    }
+
+    [Fact]
+    public async Task DeleteTopic_WithValidId_ShouldReturnNoContent()
+    {
+        // Arrange
+        SetupAuthenticatedUser(TEST_USER_ID);
+        var topicId = Guid.NewGuid();
+        _mockTopicService.Setup(s => s.DeleteTopic(topicId, Guid.Parse(TEST_USER_ID))).ReturnsAsync(true);
+
+        // Act
+        var result = await _controller.DeleteTopic(topicId);
+
+        // Assert
+        Assert.IsType<NoContentResult>(result);
+        _mockTopicService.Verify(s => s.DeleteTopic(topicId, Guid.Parse(TEST_USER_ID)), Times.Once);
+    }
+
+    [Fact]
+    public async Task DeleteTopic_WithInvalidId_ShouldReturnNotFound()
+    {
+        // Arrange
+        SetupAuthenticatedUser(TEST_USER_ID);
+        var topicId = Guid.NewGuid();
+        _mockTopicService.Setup(s => s.DeleteTopic(topicId, Guid.Parse(TEST_USER_ID))).ReturnsAsync(false);
+
+        // Act
+        var result = await _controller.DeleteTopic(topicId);
+
+        // Assert
+        Assert.IsType<NotFoundResult>(result);
+        _mockTopicService.Verify(s => s.DeleteTopic(topicId, Guid.Parse(TEST_USER_ID)), Times.Once);
+    }
+
+    [Fact]
+    public async Task GetAllPaged_ShouldReturnPaginatedResult()
+    {
+        // Arrange
+        SetupAuthenticatedUser(TEST_USER_ID);
+        var page = 1;
+        var pageSize = 2;
+
+        var topics = new List<TopicDto>
+        {
+            new TopicDto { Id = Guid.NewGuid(), Title = "Paged Topic 1", Description = "Description 1" },
+            new TopicDto { Id = Guid.NewGuid(), Title = "Paged Topic 2", Description = "Description 2" }
+        };
+
+        _mockTopicService.Setup(s => s.GetAllPaged(page, pageSize))
+            .ReturnsAsync((topics, topics.Count));
+
+        // Act
+        var result = await _controller.GetAllPaged(page, pageSize) as OkObjectResult;
+
+        // Assert
+        result.Should().NotBeNull();
+        var response = result!.Value as dynamic;
+        ((IEnumerable<TopicDto>)response.topics).Should().BeEquivalentTo(topics);
+        _mockTopicService.Verify(s => s.GetAllPaged(page, pageSize), Times.Once);
+    }
 }
