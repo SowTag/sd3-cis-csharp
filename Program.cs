@@ -36,6 +36,7 @@ builder.Services.AddHttpClient<ExternalApiAuthenticationHandler>((provider, clie
 });
 
 builder.Services.AddScoped<ITopicService, TopicService>();
+builder.Services.AddScoped<IIdeaService, IdeaService>();
 builder.Services.AddScoped<IVoteService, VoteService>();
 builder.Services.AddControllers();
 
