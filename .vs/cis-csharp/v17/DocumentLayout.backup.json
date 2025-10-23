@@ -1,0 +1,350 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\controllers\\topicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:controllers\\topicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\services\\topicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:services\\topicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\services\\itopicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:services\\itopicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\authentication\\externalapiauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:authentication\\externalapiauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\data\\mysqldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:data\\mysqldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\dtos\\userinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:dtos\\userinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\dtos\\topicdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:dtos\\topicdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\dtos\\createtopicdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:dtos\\createtopicdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\migrations\\mysqldbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:migrations\\mysqldbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\migrations\\20251008043728_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:migrations\\20251008043728_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\models\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:models\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|c:\\users\\sebac\\onedrive\\desktop\\jala\\desarollo 3\\cis-csharp\\models\\idea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D00E272-D1CB-4241-A696-9A2CC3EF5F22}|cis-csharp.csproj|solutionrelative:models\\idea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-22T20:24:25.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-22T20:24:24.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserInfoDto.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Dtos\\UserInfoDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\UserInfoDto.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Dtos\\UserInfoDto.cs",
+              "RelativeToolTip": "Dtos\\UserInfoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:45:08.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExternalApiAuthenticationHandler.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Authentication\\ExternalApiAuthenticationHandler.cs",
+              "RelativeDocumentMoniker": "Authentication\\ExternalApiAuthenticationHandler.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Authentication\\ExternalApiAuthenticationHandler.cs",
+              "RelativeToolTip": "Authentication\\ExternalApiAuthenticationHandler.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAswGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:50.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TopicsController.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Controllers\\TopicsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TopicsController.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Controllers\\TopicsController.cs",
+              "RelativeToolTip": "Controllers\\TopicsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:46.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MySqlDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Data\\MySqlDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\MySqlDbContext.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Data\\MySqlDbContext.cs",
+              "RelativeToolTip": "Data\\MySqlDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:42.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\UserDto.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:35.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TopicDto.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Dtos\\TopicDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\TopicDto.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Dtos\\TopicDto.cs",
+              "RelativeToolTip": "Dtos\\TopicDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:34.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateTopicDto.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Dtos\\CreateTopicDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CreateTopicDto.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Dtos\\CreateTopicDto.cs",
+              "RelativeToolTip": "Dtos\\CreateTopicDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:33.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MySqlDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Migrations\\MySqlDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\MySqlDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Migrations\\MySqlDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\MySqlDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAADwv5EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:29.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251008043728_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Migrations\\20251008043728_Initial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251008043728_Initial.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Migrations\\20251008043728_Initial.cs",
+              "RelativeToolTip": "Migrations\\20251008043728_Initial.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAswGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:26.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Vote.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Models\\Vote.cs",
+              "RelativeDocumentMoniker": "Models\\Vote.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Models\\Vote.cs",
+              "RelativeToolTip": "Models\\Vote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:20.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Topic.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Models\\Topic.cs",
+              "RelativeDocumentMoniker": "Models\\Topic.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Models\\Topic.cs",
+              "RelativeToolTip": "Models\\Topic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:19.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Idea.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Models\\Idea.cs",
+              "RelativeDocumentMoniker": "Models\\Idea.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Models\\Idea.cs",
+              "RelativeToolTip": "Models\\Idea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:41:13.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TopicService.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Services\\TopicService.cs",
+              "RelativeDocumentMoniker": "Services\\TopicService.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Services\\TopicService.cs",
+              "RelativeToolTip": "Services\\TopicService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:40:46.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITopicService.cs",
+              "DocumentMoniker": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Services\\ITopicService.cs",
+              "RelativeDocumentMoniker": "Services\\ITopicService.cs",
+              "ToolTip": "C:\\Users\\sebac\\OneDrive\\Desktop\\Jala\\desarollo 3\\cis-csharp\\Services\\ITopicService.cs",
+              "RelativeToolTip": "Services\\ITopicService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:40:39.907Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 182,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
