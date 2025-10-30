@@ -27,19 +27,7 @@ build:
 test:
   stage: test
   script:
-    - dotnet test $PROJECT_CSPROJ_PATH --no-build -c Release --logger "junit;OutputFilePath=junit-report.xml" /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:CoverletOutput=./coverage/coverage.cobertura.xml
-
-  artifacts:
-    reports:
-      junit: junit-report.xml
-      coverage_report:
-        coverage_format: cobertura
-        path: coverage/coverage.cobertura.xml
-
-    paths:
-      - coverage/
-
-    when: always
+    - dotnet test $PROJECT_CSPROJ_PATH -c Release /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:CoverletOutput=./coverage/coverage.cobertura.xml
 
 publish:
   stage: publish
