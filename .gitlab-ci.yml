@@ -32,7 +32,7 @@ test:
 publish:
   stage: publish
   script:
-    - dotnet publish $PROJECT_CSPROJ_PATH --no-build -c Release -o $PUBLISH_DIR
+    - dotnet publish $PROJECT_CSPROJ_PATH -c Release -o $PUBLISH_DIR
   artifacts:
     paths:
       - $PUBLISH_DIR/
