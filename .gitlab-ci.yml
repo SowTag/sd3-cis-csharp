@@ -1,0 +1,53 @@
+image: mcr.microsoft.com/dotnet/sdk:9.0
+
+stages:
+  - build
+  - test
+  - publish
+
+variables:
+  PROJECT_SLN_PATH: "cis-csharp.sln"
+  PROJECT_CSPROJ_PATH: "cis-csharp.csproj"
+  PUBLISH_DIR: "publish"
+
+cache:
+  key: "$CI_COMMIT_REF_SLUG-nuget"
+  paths:
+    - .nuget/packages
+
+before_script:
+  - dotnet --version
+  - dotnet restore $PROJECT_SLN_PATH
+
+build:
+  stage: build
+  script:
+    - dotnet build $PROJECT_SLN_PATH --no-restore -c Release
+
+test:
+  stage: test
+  script:
+    - dotnet test $PROJECT_CSPROJ_PATH --no-build -c Release --logger "junit;OutputFilePath=junit-report.xml" /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:CoverletOutput=./coverage/coverage.cobertura.xml
+
+  artifacts:
+    reports:
+      junit: junit-report.xml
+      coverage_report:
+        coverage_format: cobertura
+        path: coverage/coverage.cobertura.xml
+
+    paths:
+      - coverage/
+
+    when: always
+
+publish:
+  stage: publish
+  script:
+    - dotnet publish $PROJECT_CSPROJ_PATH --no-build -c Release -o $PUBLISH_DIR
+  artifacts:
+    paths:
+      - $PUBLISH_DIR/
+    expire_in: 1 week
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
