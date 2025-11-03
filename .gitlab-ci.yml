@@ -26,6 +26,13 @@ build:
 
 test:
   stage: test
+  before_script:
+    # FIX PARA Mongo2Go - crear enlaces simbólicos para las librerías
+    - echo "Fixing Mongo2Go library dependencies..."
+    - mkdir -p /usr/lib/x86_64-linux-gnu/
+    - ln -sf /usr/lib/x86_64-linux-gnu/libcrypto.so.3 /usr/lib/x86_64-linux-gnu/libcrypto.so.1.1 || true
+    - ln -sf /usr/lib/x86_64-linux-gnu/libssl.so.3 /usr/lib/x86_64-linux-gnu/libssl.so.1.1 || true
+    - echo "Library fix completed"
   script:
     - dotnet test $PROJECT_CSPROJ_PATH -c Release /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:CoverletOutput=./coverage/coverage.cobertura.xml
 
